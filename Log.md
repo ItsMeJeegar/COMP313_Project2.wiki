@@ -6,3 +6,4 @@ Implementation for comp313:
 - Host on cloud
 - Mobile web front-end (Bootstrap)
 - nosql implementation (Google Firebase: authentication and db)
+- Unit testing
