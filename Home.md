@@ -3,6 +3,3 @@ foodCentennial Project was originally developed as a web application using Java 
 Apart from the existing features, the following additions are planned to the project:
 * Manage items with sizes
 * Offers/Discounts using codes
-
-The Release 1.0 is live [here](http://jeegarthecoder.com/foodcentennial/main/index_home.html).
-The Release 1.0 demonstration video can be found [here](https://drive.google.com/file/d/0BxehOBGBwMxmNnotdUhwYkJtLXc/view?usp=sharing).
